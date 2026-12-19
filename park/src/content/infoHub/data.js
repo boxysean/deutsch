@@ -170,7 +170,8 @@ const EXAM_A1 = [
 // ZDÖ B1 is structurally unlike A1 and A2: Lesen and Sprachbausteine are ONE
 // subtest sharing a clock and a score, and there is NO per-subtest minimum —
 // only 60% of each module. Figures from the ZDÖ B1 Durchführungsbestimmungen
-// (März 2019) §1.4, §4.1–4.3, §5, §6.1–6.3, task types from the Modellsatz.
+// (Oktober 2023) §1.4, §6.1–6.3 and the Gesamtbogen Vers. 2.0 (June 2026);
+// task types from the 2026 Modellsatz.
 const EXAM_B1 = [
   ["Lesen & Sprachbausteine", "5 Aufgaben · 40 Items", "90 Min", "105 Punkte", "—"],
   ["Hören", "3 Aufgaben · 20 Items", "ca. 30 Min", "75 Punkte", "—"],
@@ -224,6 +225,10 @@ const MASTERY_B1 = [
       ["b1-w-geld", "Konsum, Geld, Verträge, Kündigung"],
       ["b1-w-umwelt", "Umwelt, Klima, Nachhaltigkeit"],
       ["b1-w-medien", "Medien, Internet, Datenschutz"],
+      ["b1-w-familie", "Familie, Kinderbetreuung, Schule — das häufigste Thema im Modellsatz"],
+      ["b1-w-wohnen", "Wohnen, Umzug, Miete, Nachbarschaft"],
+      ["b1-w-mobil", "Verkehr, Öffis, Auto, Pendeln"],
+      ["b1-w-alltag", "Beziehungen, Gefühle, Essen, Freizeit und Reisen"],
       ["b1-w-at", "Österreichisches Standarddeutsch und Landeskunde"],
     ],
   },
@@ -235,9 +240,9 @@ const MASTERY_B1 = [
       ["b1-f-lesen3", "Lesen 3: zehn Situationen und zwölf Anzeigen — 0 eintragen, wenn keine passt"],
       ["b1-f-sb1", "Sprachbausteine 1: Lückentext, pro Lücke A, B oder C"],
       ["b1-f-sb2", "Sprachbausteine 2: Brief aus einer Wortliste ergänzen, jedes Wort nur ein Mal"],
-      ["b1-f-hoeren1", "Hören 1: fünf Stellungnahmen zu einem Thema zuordnen"],
-      ["b1-f-hoeren2", "Hören 2: Radiogespräch, richtig/falsch"],
-      ["b1-f-hoeren3", "Hören 3: fünf kurze Alltagstexte, richtig/falsch plus Auswahl"],
+      ["b1-f-hoeren1", "Hören 1: fünf Stellungnahmen zu einem Thema, richtig/falsch — nur einmal gehört"],
+      ["b1-f-hoeren2", "Hören 2: Radiogespräch, zehn Sätze richtig/falsch"],
+      ["b1-f-hoeren3", "Hören 3: fünf kurze Alltagstexte, richtig/falsch"],
       ["b1-f-schreiben", "Schreiben: eine der zwei Varianten wählen und alle Leitpunkte abdecken"],
       ["b1-f-sprechen1", "Sprechen 1: Kontaktaufnahme — die Partnerin/den Partner kennenlernen"],
       ["b1-f-sprechen2", "Sprechen 2: Gespräch über ein Thema, eigene Meinung begründen"],

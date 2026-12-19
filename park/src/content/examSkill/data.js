@@ -3,6 +3,8 @@
 // Trainingstexte here are eigens geschrieben (kein Originalmaterial des ÖSD),
 // weil die Hörtexte des Modellsatzes als Audio vorliegen.
 
+import { SKILLS_B1 } from "./b1.js";
+
 const HOEREN = {
   intro:
     "Hören ist der Prüfungsteil, an dem die meisten scheitern — nicht wegen des Wortschatzes, sondern weil man einmal hängen bleibt und dann drei Items verliert. 3 Aufgaben, 14 Items, ca. 15 Minuten, 30 Punkte. Achtung: Du brauchst hier mindestens 6 Punkte, sonst ist das ganze Modul durchgefallen — egal wie gut der Rest war.",
@@ -520,4 +522,5 @@ export const SKILLS = {
   hoeren: HOEREN,
   schreiben: SCHREIBEN,
   sprechen: SPRECHEN,
+  ...SKILLS_B1,
 };
