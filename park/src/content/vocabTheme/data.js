@@ -9,6 +9,7 @@ import { THEMES_A1 } from "./a1.js";
 import { THEMES_A1B } from "./a1b.js";
 import { THEMES_A1C } from "./a1c.js";
 import { THEMES_B1 } from "./b1.js";
+import { THEMES_B1B } from "./b1b.js";
 
 // One map across every level; registry.js slices it per level. Zone ids are
 // unique across levels, so A1's "Wohnen" and A2's are simply two entries.
@@ -17,6 +18,7 @@ export const THEMES = {
   ...THEMES_A1B,
   ...THEMES_A1C,
   ...THEMES_B1,
+  ...THEMES_B1B,
   ...THEMES2,
   ...THEMES3,
   ...THEMES4,

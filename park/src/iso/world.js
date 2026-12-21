@@ -147,7 +147,16 @@ export function buildWorld() {
     );
     if (!list.length) return;
 
-    const path = walk(street.segments);
+    // A level with more houses than the street was drawn for gets a longer
+    // street rather than two houses on one plot: B1's fourteen grammar topics
+    // outran the forty tiles that A2's eleven needed, and the last four were
+    // drawn in pairs on top of each other.
+    const needed = street.firstStation + Math.floor((list.length - 1) / 2) * street.spacing;
+    const drawn = street.segments.reduce((n, seg) => n + seg.len, 0);
+    const segments = street.segments.map((seg, i, all) =>
+      i === all.length - 1 && needed > drawn ? { ...seg, len: seg.len + needed - drawn } : seg
+    );
+    const path = walk(segments);
     path.forEach((p, i) => {
       if (i === 0) return;
       setTile(p.tx, p.ty, "path", category);
